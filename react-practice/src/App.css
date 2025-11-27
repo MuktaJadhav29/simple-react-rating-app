@@ -1,0 +1,12 @@
+.stars span {
+  font-size: 4em;
+  color:rgb(15, 15, 14);
+}
+.stars:hover{
+  cursor: pointer;
+  opacity: 0.6;
+}
+
+.stars span:hover{
+  color: gold;
+}
